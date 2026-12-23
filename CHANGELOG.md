@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.60.4
+
+- Reviewed against All-in-One WP Migration 7.115.
+
 ## 1.60.3
 
 - Reviewed against All-in-One WP Migration 7.114.
